@@ -1,18 +1,8 @@
 # 🚨 Fanza TV Plus 独家即将下架影片
 
-> **最后更新**: `2026-11-27 23:56:48 (UTC)`
-> **独家影片**: `25` 部 (已过滤 PREMIUM 内容)
+> **最后更新**: `2026-11-28 22:25:25 (UTC)`
+> **独家影片**: `28` 部 (已过滤 PREMIUM 内容)
 > 💡 **提示**: 点击【影片标题】跳转至 DMM 播放页；点击【封面图】查看高清大图。
-
----
-
-### 🎬 [突如はじまる恋の瞬間。美しきレズビアン関係 ロシアンビューティ×ジャパニーズビューティ リリー・ハート 東希美](https://tv.dmm.co.jp/vod/detail/?title_id=bban00322)
-
-**ID**: `bban00322` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `3.54` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-11-28`
-
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bban00322/bban00322pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bban00322/bban00322pl.jpg)
-
-> 女性同士がこんなに気持ちがいいなんて知らなかった。もうアナタ無しでは私の人生、考えられない。こんなに燃えるような恋の感情は初めて！ロシアンビューティ、リリー・ハートとジャパニーズビューティ、東希美の軌跡のWレズ解禁！美しきレズビアンをご堪能ください。
 
 ---
 
@@ -253,6 +243,46 @@
 [<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bban00311/bban00311pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bban00311/bban00311pl.jpg)
 
 > 【若宮はずき ビビアン初レズ】結婚して3年の若妻はずきは、夫とのセックスレスから欲求不満になっていた。家で一人で自慰をしても満足できない身体は、どんどん性欲を溜め込んでいくばかり。そんなある日、気分転換になればと、出張エステのマッサージを呼んでみる事にしたのだが…。いやらしい手つきで際どい部分を焦ら...
+
+---
+
+### 🎬 [あなたごめんね 欲求不満な若妻さんは他人のチ●ポが大好物！ お食事の後はチ●ポですっきりしちゃいます！！](https://tv.dmm.co.jp/vod/detail/?title_id=avkh00190)
+
+**ID**: `avkh00190` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `4.86` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
+
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00190/avkh00190pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00190/avkh00190pl.jpg)
+
+> 美人で清楚な奥様が日頃の欲求不満を解消するために旦那以外のチ●ポを求めちゃいます。人妻のいやらしい舌使いでデカチンをナメナメするとマ●コはヌレヌレ。シャワーでイチャイチャした後はトロトロマ●コを激ピストン！絶叫しながらイキまくる奥様にたっぷりザーメン発射しちゃいます。疲れ果ててグッタリの人妻さん。エ...
+
+---
+
+### 🎬 [あなたごめんね 清楚で巨乳な奥様はとても積極的！ 久しぶりのデカチンで大絶叫セックス！！](https://tv.dmm.co.jp/vod/detail/?title_id=avkh00187)
+
+**ID**: `avkh00187` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `4` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
+
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00187/avkh00187pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00187/avkh00187pl.jpg)
+
+> 美白美乳の奥様と関西訛りの陽気な奥様。どちらもセックスレスで欲求不満の塊に…。普段持て余しているカラダはちょっと触れるとビクビク快感に震えちゃいます。目の前にデカチンを出せば撮られていることに喜びを感じてジュポジュポパクリ。旦那とはできないイチャイチャプレイで他人のチ●ポをハメちゃいます。
+
+---
+
+### 🎬 [青春時代宣言！！ めちゃカワ浪人生は見かけによらずドスケベボディ！ 美巨乳を揺らしながらの本気セックスでイキまくり！！ 弥生みづき](https://tv.dmm.co.jp/vod/detail/?title_id=bcpv00161)
+
+**ID**: `bcpv00161` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `5` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
+
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bcpv00161/bcpv00161pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bcpv00161/bcpv00161pl.jpg)
+
+> 一人暮らしの浪人生みづきちゃんとたっぷりイチャラブセックスしちゃいます。勉強疲れのモヤモヤをセックスで解消しちゃうというスケベっ娘です。デカチンが大好きでいやらしい音を立ててしゃぶってくれると思わずお口に発射！お返しにオマ●コに激ピストンでご奉仕すると絶叫しながらイッちゃいました。
+
+---
+
+### 🎬 [あなたごめんね デカパイ奥様はセックスがお好き。旦那にもしてない人妻テクでチ●ポイカせちゃいます！](https://tv.dmm.co.jp/vod/detail/?title_id=avkh00191)
+
+**ID**: `avkh00191` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `5` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
+
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00191/avkh00191pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00191/avkh00191pl.jpg)
+
+> 下着からはみ出ちゃうほどの巨乳を持った2人の奥様をハメハメ。柔らかそうなおっぱいは揉んでよし吸ってよしで感度も抜群。旦那さんとは違うデカチンをしゃぶるとマ●コはヌレヌレ。ご自慢のおっぱいでもデカチンを挟んでシコシコ。最後はトロトロに柔らかくなったオマ●コにハメハメしてお胸にお口にたっぷりザーメン発射...
 
 ---
 
