@@ -1,7 +1,7 @@
 # 🚨 Fanza TV Plus 独家即将下架影片
 
-> **最后更新**: `2026-12-01 06:32:51 (UTC)`
-> **独家影片**: `27` 部 (已过滤 PREMIUM 内容)
+> **最后更新**: `2026-12-02 13:39:59 (UTC)`
+> **独家影片**: `28` 部 (已过滤 PREMIUM 内容)
 > 💡 **提示**: 点击【影片标题】跳转至 DMM 播放页；点击【封面图】查看高清大图。
 
 ---
@@ -273,6 +273,16 @@
 [<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1nhdtb87503/1nhdtb87503pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1nhdtb87503/1nhdtb87503pl.jpg)
 
 > SNSで個撮のアポ取りをしたのは笑顔が可愛いギャルJ○！ お小遣いアップをチラつかせエッチ交渉を持ちかけるも決裂！ ガードが固い少女にこっそり媚薬を盛ったら…想像以上の効き目でブッ壊れ！！意識を朦朧とさせながら白目イキ！ たっぷりイカせてチ○ポ挿し！ 肉人形状態の少女に無断で何度も種付け！！※この作...
+
+---
+
+### 🎬 [真咲南朋監督×素人ナンパ企画 人気女優の素人レズナンパ即ハメBEST4時間](https://tv.dmm.co.jp/vod/detail/?title_id=bbss00050)
+
+**ID**: `bbss00050` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `4.5` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2027-01-01`
+
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bbss00050/bbss00050pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bbss00050/bbss00050pl.jpg)
+
+> 真咲南朋監督×レズナンパ企画の大人気作品を集めた総集編が登場！レズテク女優が素人さんに声をかけその場で即ハメしちゃう人気のナンパシリーズや懐かしの作品までたっぷりと収録したレズSEX240分！
 
 ---
 
