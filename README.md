@@ -1,7 +1,7 @@
 # 🚨 Fanza TV Plus 独家即将下架影片
 
-> **最后更新**: `2026-12-04 23:02:04 (UTC)`
-> **独家影片**: `28` 部 (已过滤 PREMIUM 内容)
+> **最后更新**: `2026-12-05 22:38:30 (UTC)`
+> **独家影片**: `29` 部 (已过滤 PREMIUM 内容)
 > 💡 **提示**: 点击【影片标题】跳转至 DMM 播放页；点击【封面图】查看高清大图。
 
 ---
@@ -283,6 +283,16 @@
 [<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bbss00050/bbss00050pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bbss00050/bbss00050pl.jpg)
 
 > 真咲南朋監督×レズナンパ企画の大人気作品を集めた総集編が登場！レズテク女優が素人さんに声をかけその場で即ハメしちゃう人気のナンパシリーズや懐かしの作品までたっぷりと収録したレズSEX240分！
+
+---
+
+### 🎬 [石橋渉の素人中出し9](https://tv.dmm.co.jp/vod/detail/?title_id=mdud00468)
+
+**ID**: `mdud00468` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `2` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2027-01-04`
+
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/mdud00468/mdud00468pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/mdud00468/mdud00468pl.jpg)
+
+> 大ヒット『素人生ドル』シリーズの石橋渉監督がさらに過激になって帰ってきた！街の中はマスクを付けている人ばかり。だからこそできた、目元だけならばれないからと女の子も過激にエスカレート！生ハメを受け入れ終にはガチ中出しまで受け入れちゃいます！素人娘の性がここにあり！
 
 ---
 
