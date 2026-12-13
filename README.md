@@ -1,18 +1,8 @@
 # 🚨 Fanza TV Plus 独家即将下架影片
 
-> **最后更新**: `2026-12-12 08:04:30 (UTC)`
-> **独家影片**: `27` 部 (已过滤 PREMIUM 内容)
+> **最后更新**: `2026-12-13 06:17:05 (UTC)`
+> **独家影片**: `26` 部 (已过滤 PREMIUM 内容)
 > 💡 **提示**: 点击【影片标题】跳转至 DMM 播放页；点击【封面图】查看高清大图。
-
----
-
-### 🎬 [女をトロットロにさせる焦らし・耳舐め・全身愛撫レズビアン](https://tv.dmm.co.jp/vod/detail/?title_id=bban00310)
-
-**ID**: `bban00310` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `3.94` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-13`
-
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bban00310/bban00310pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bban00310/bban00310pl.jpg)
-
-> 「さぁ、今日から壊れちゃうまで、私たちと遊びましょう」深田えいみがある日突然、謎の痴女3人組に監禁されトロットロに蕩けきるまで徹底的に弄ばれる！いやらしい両耳舐め、全身舐め、愛液あふれる愛撫…ペニバンSEX，痴女3Pイカセ、媚薬と筆を使った痴女達の焦らし…ワケも分からないまま痴女達のレズ玩具にされ圧...
 
 ---
 
