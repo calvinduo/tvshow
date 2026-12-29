@@ -1,48 +1,18 @@
 # 🚨 Fanza TV Plus 独家即将下架影片
 
-> **最后更新**: `2026-12-27 20:28:12 (UTC)`
-> **独家影片**: `22` 部 (已过滤 PREMIUM 内容)
+> **最后更新**: `2026-12-29 00:30:49 (UTC)`
+> **独家影片**: `18` 部 (已过滤 PREMIUM 内容)
 > 💡 **提示**: 点击【影片标题】跳转至 DMM 播放页；点击【封面图】查看高清大图。
 
 ---
 
-### 🎬 [あなたごめんね 欲求不満な若妻さんは他人のチ●ポが大好物！ お食事の後はチ●ポですっきりしちゃいます！！](https://tv.dmm.co.jp/vod/detail/?title_id=avkh00190)
+### 🎬 [羽田希 AV引退 最後のレズ覚醒 ～濃厚キス、絶頂貝合わせ、双頭ディルド、同時大量潮吹き～](https://tv.dmm.co.jp/vod/detail/?title_id=1shh00033)
 
-**ID**: `avkh00190` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `4.86` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
+**ID**: `1shh00033` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `4.4` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-31`
 
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00190/avkh00190pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00190/avkh00190pl.jpg)
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1shh00033/1shh00033pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1shh00033/1shh00033pl.jpg)
 
-> 美人で清楚な奥様が日頃の欲求不満を解消するために旦那以外のチ●ポを求めちゃいます。人妻のいやらしい舌使いでデカチンをナメナメするとマ●コはヌレヌレ。シャワーでイチャイチャした後はトロトロマ●コを激ピストン！絶叫しながらイキまくる奥様にたっぷりザーメン発射しちゃいます。疲れ果ててグッタリの人妻さん。エ...
-
----
-
-### 🎬 [あなたごめんね 清楚で巨乳な奥様はとても積極的！ 久しぶりのデカチンで大絶叫セックス！！](https://tv.dmm.co.jp/vod/detail/?title_id=avkh00187)
-
-**ID**: `avkh00187` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `4` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
-
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00187/avkh00187pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00187/avkh00187pl.jpg)
-
-> 美白美乳の奥様と関西訛りの陽気な奥様。どちらもセックスレスで欲求不満の塊に…。普段持て余しているカラダはちょっと触れるとビクビク快感に震えちゃいます。目の前にデカチンを出せば撮られていることに喜びを感じてジュポジュポパクリ。旦那とはできないイチャイチャプレイで他人のチ●ポをハメちゃいます。
-
----
-
-### 🎬 [青春時代宣言！！ めちゃカワ浪人生は見かけによらずドスケベボディ！ 美巨乳を揺らしながらの本気セックスでイキまくり！！ 弥生みづき](https://tv.dmm.co.jp/vod/detail/?title_id=bcpv00161)
-
-**ID**: `bcpv00161` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `5` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
-
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bcpv00161/bcpv00161pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/bcpv00161/bcpv00161pl.jpg)
-
-> 一人暮らしの浪人生みづきちゃんとたっぷりイチャラブセックスしちゃいます。勉強疲れのモヤモヤをセックスで解消しちゃうというスケベっ娘です。デカチンが大好きでいやらしい音を立ててしゃぶってくれると思わずお口に発射！お返しにオマ●コに激ピストンでご奉仕すると絶叫しながらイッちゃいました。
-
----
-
-### 🎬 [あなたごめんね デカパイ奥様はセックスがお好き。旦那にもしてない人妻テクでチ●ポイカせちゃいます！](https://tv.dmm.co.jp/vod/detail/?title_id=avkh00191)
-
-**ID**: `avkh00191` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `5` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-28`
-
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00191/avkh00191pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/avkh00191/avkh00191pl.jpg)
-
-> 下着からはみ出ちゃうほどの巨乳を持った2人の奥様をハメハメ。柔らかそうなおっぱいは揉んでよし吸ってよしで感度も抜群。旦那さんとは違うデカチンをしゃぶるとマ●コはヌレヌレ。ご自慢のおっぱいでもデカチンを挟んでシコシコ。最後はトロトロに柔らかくなったオマ●コにハメハメしてお胸にお口にたっぷりザーメン発射...
+> デビューから13年…羽田希がAV引退！！最後の‘レズ’に挑む！ ラストレズのお相手は浜崎真緒！ 見つめ合い、舌を絡めて、まずは濃厚ベロチュウから…。「恥ずかしいけど、すごく感じちゃう…」お互いに火がつきだすと…責めて、責められ、痙攣が止まらない！！相互手マンでアクメ潮を吹かせ合い、双頭ディルドで百合...
 
 ---
 
@@ -73,16 +43,6 @@
 [<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/h_172hmgl00176/h_172hmgl00176pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/h_172hmgl00176/h_172hmgl00176pl.jpg)
 
 > 端正な顔立ちとスレンダーボディに綺麗なお椀型Eカップおっぱいと大きなプリケツを持つ東条蒼20歳。まずは白昼のミニスカ散歩からホテルに連れ込み、美しいボディラインを焦らしながらゆっくりタッチ。するとハアハア吐息を漏らして目も虚ろ。なのでプリケツを天高く突き出させ、最高級の四つん這いからギンギンの肉棒を...
-
----
-
-### 🎬 [羽田希 AV引退 最後のレズ覚醒 ～濃厚キス、絶頂貝合わせ、双頭ディルド、同時大量潮吹き～](https://tv.dmm.co.jp/vod/detail/?title_id=1shh00033)
-
-**ID**: `1shh00033` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `5` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-31`
-
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1shh00033/1shh00033pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1shh00033/1shh00033pl.jpg)
-
-> デビューから13年…羽田希がAV引退！！最後の‘レズ’に挑む！ ラストレズのお相手は浜崎真緒！ 見つめ合い、舌を絡めて、まずは濃厚ベロチュウから…。「恥ずかしいけど、すごく感じちゃう…」お互いに火がつきだすと…責めて、責められ、痙攣が止まらない！！相互手マンでアクメ潮を吹かせ合い、双頭ディルドで百合...
 
 ---
 
@@ -136,6 +96,16 @@
 
 ---
 
+### 🎬 [個人撮影で頑なにSEXを拒む女子○生に媚薬を盛ったら強力すぎてぶっ倒れたので…痙攣睡姦中出し2 無様白目剥きギャル子](https://tv.dmm.co.jp/vod/detail/?title_id=1nhdtb87503)
+
+**ID**: `1nhdtb87503` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `2` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-31`
+
+[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1nhdtb87503/1nhdtb87503pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1nhdtb87503/1nhdtb87503pl.jpg)
+
+> SNSで個撮のアポ取りをしたのは笑顔が可愛いギャルJ○！ お小遣いアップをチラつかせエッチ交渉を持ちかけるも決裂！ ガードが固い少女にこっそり媚薬を盛ったら…想像以上の効き目でブッ壊れ！！意識を朦朧とさせながら白目イキ！ たっぷりイカせてチ○ポ挿し！ 肉人形状態の少女に無断で何度も種付け！！※この作...
+
+---
+
 ### 🎬 [可愛い！！美少女のフェラチオ＆手コキ 全て見せます！50人安心の1013分SUPER BEST vol.01](https://tv.dmm.co.jp/vod/detail/?title_id=h_1711long00028)
 
 **ID**: `h_1711long00028` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `暂无` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-31`
@@ -173,16 +143,6 @@
 [<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1sho00012/1sho00012pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1sho00012/1sho00012pl.jpg)
 
 > 清純派グラビアアイドル白石美優が魅せる、限界激エロパフォーマンス。マイクロ水着でプールに入ったり、サイクリングしたり美優ちゃんのすべてをみせちゃいます。エスカレートするスタッフの指示にタジタジしながらもすべてをクリア！最後の入浴シーンでのピーナッツクリームは必見…デビュー作なのにここまでやるか？
-
----
-
-### 🎬 [個人撮影で頑なにSEXを拒む女子○生に媚薬を盛ったら強力すぎてぶっ倒れたので…痙攣睡姦中出し2 無様白目剥きギャル子](https://tv.dmm.co.jp/vod/detail/?title_id=1nhdtb87503)
-
-**ID**: `1nhdtb87503` &nbsp;&nbsp;|&nbsp;&nbsp; ⭐ **评分**: `暂无` &nbsp;&nbsp;|&nbsp;&nbsp; ⏳ **下架日期**: `2026-12-31`
-
-[<img src='https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1nhdtb87503/1nhdtb87503pl.jpg' width='800'>](https://awsimgsrc.dmm.co.jp/dig_white/digital/video/1nhdtb87503/1nhdtb87503pl.jpg)
-
-> SNSで個撮のアポ取りをしたのは笑顔が可愛いギャルJ○！ お小遣いアップをチラつかせエッチ交渉を持ちかけるも決裂！ ガードが固い少女にこっそり媚薬を盛ったら…想像以上の効き目でブッ壊れ！！意識を朦朧とさせながら白目イキ！ たっぷりイカせてチ○ポ挿し！ 肉人形状態の少女に無断で何度も種付け！！※この作...
 
 ---
 
